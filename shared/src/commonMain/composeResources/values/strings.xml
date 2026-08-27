@@ -1,0 +1,145 @@
+<!--
+  Every string in this file is inherited verbatim by any overlay projects.
+  Compose Resources generates a per-module Res and has no res/-style merge, so an overlay
+  CANNOT override a string by key: editing a string here changes every brand's UI, with no
+  compile error and no failing test.
+
+  This means wording here must be generic Subsonic/player vocabulary — words a KSub user connecting
+  to a Subsonic server would recognise. If a brand words something differently, do not edit it here:
+  add a member to fm.ksub.brand.BrandStrings, leave the generic wording in KSubBrandStrings (which
+  can reference this file to populate its value), and let the brand point the member at its own
+  resource.
+-->
+<resources>
+    <!-- Service name supplied by the bound BrandConfig. -->
+    <string name="service_name_template">Connected to %1$s</string>
+    <string name="tracks">tracks</string>
+    <string name="forward">Forward</string>
+    <string name="back">Back</string>
+    <string name="play">Play</string>
+    <string name="pause">Pause</string>
+    <string name="rewind_5_sec">Rewind by 5 seconds</string>
+    <string name="forward_5_sec">Forward by 5 seconds</string>
+
+    <!-- Strings related to login -->
+    <string name="prompt_server_host">Server host</string>
+    <string name="prompt_username">Username</string>
+    <string name="prompt_password">Password</string>
+    <string name="action_sign_in">Sign in</string>
+    <string name="dismiss">Dismiss</string>
+    <string name="filter_music_folder">Filter by music folder</string>
+    <string name="all_music_folders">All music folders</string>
+    <string name="selected_music_folder">Selected music folder</string>
+    <string name="play_now">Play Now</string>
+    <string name="add_to_queue">Add to end of queue</string>
+    <string name="more_options">More options</string>
+
+    <!-- Play queue strings -->
+    <string name="play_queue">Play Queue</string>
+    <string name="no_tracks_queued">No tracks in queue</string>
+    <string name="next_disabled_end_of_queue">No next track - end of queue</string>
+    <string name="previous_disabled_start_of_queue">No previous track - start of queue</string>
+    <string name="clear_queue">Clear play queue</string>
+    <string name="queue_cleared">Queue cleared</string>
+    <string name="undo">Undo</string>
+    <string name="play_all_tracks_in_folder">Play all tracks in folder</string>
+    <string name="add_all_tracks_to_queue">Add all tracks to end of queue</string>
+    <string name="folder_actions">Folder actions</string>
+    <string name="replaced_queue_with_n_tracks">Replaced play queue with %1$d tracks</string>
+    <string name="added_n_tracks_to_queue">Added %1$d tracks to play queue</string>
+    <string name="track_singular">track</string>
+    <string name="track_plural">tracks</string>
+
+    <!-- Navigation strings -->
+    <string name="nav_home">Home</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_search">Search</string>
+    <string name="coming_soon">Coming soon</string>
+
+    <!-- Library screen strings -->
+    <string name="library_title">Library</string>
+    <string name="carousel_all_music_folders">All Music Folders</string>
+    <string name="empty_music_folders">No music folders configured</string>
+
+    <!-- Album carousel strings -->
+    <string name="carousel_albums_az">Albums A-Z</string>
+    <string name="empty_albums">No albums in your library yet</string>
+    <string name="error_loading_albums">Failed to load albums</string>
+    <string name="retry">Retry</string>
+
+    <!-- Artist carousel strings -->
+    <string name="carousel_artists_az">Artists A-Z</string>
+    <string name="empty_artists">No artists in your library yet</string>
+    <string name="error_loading_artists">Failed to load artists</string>
+
+    <!-- Album list strings -->
+    <string name="albums_title">Albums</string>
+    <string name="album_singular">Album</string>
+    <string name="sort_recently_added">Recently Added</string>
+    <string name="sort_name_az">Name (A-Z)</string>
+    <string name="sort_recently_played">Recently Played</string>
+    <string name="sort">Sort</string>
+
+    <!-- Detail pane (wide-screen master/detail) content descriptions -->
+    <string name="pane_collapse">Collapse detail pane</string>
+    <string name="pane_back">Back</string>
+
+    <!-- Account menu strings -->
+    <string name="logout">Logout</string>
+
+    <!-- Diagnostics -->
+    <string name="export_logs">Export logs</string>
+    <string name="preparing_logs">Preparing logs…</string>
+    <string name="no_logs_to_export">No logs to export</string>
+
+    <!-- Album detail strings -->
+    <string name="album_detail_title">Album</string>
+    <string name="album_play_all">Play All</string>
+    <string name="album_add_to_queue">Add to Queue</string>
+
+    <!-- Playlist carousel strings -->
+    <string name="carousel_playlists_az">Playlists A-Z</string>
+    <string name="empty_playlists">No playlists found</string>
+    <string name="error_loading_playlists">Error loading playlists</string>
+
+    <!-- Playlist detail strings -->
+    <string name="playlist_detail_title">Playlist</string>
+
+    <!-- Playlist list strings -->
+    <string name="playlists_title">Playlists</string>
+
+    <!-- Artist list strings -->
+    <string name="artists_title">Artists</string>
+    <string name="artist_detail_title">Artist</string>
+    <string name="artist_albums">Albums</string>
+    <string name="artist_songs">Songs</string>
+    <string name="artist_play_all">Play All</string>
+    <string name="artist_add_to_queue">Add to Queue</string>
+
+    <!-- Browse / dashboard strings -->
+    <string name="account">Account</string>
+    <string name="folder">Folder</string>
+    <string name="see_all">See all %1$s</string>
+    <string name="browser_title">Browser</string>
+    <string name="connection_error">Connection Error</string>
+    <string name="unknown_music_folder">Unknown</string>
+
+    <!-- Player strings -->
+    <string name="no_track_playing">No track playing</string>
+    <string name="delete_track">Delete track</string>
+
+    <!-- Login / auth strings -->
+    <string name="login_successful">Login successful!</string>
+    <string name="logged_out">You have been logged out</string>
+    <string name="error_credentials_empty">Username and password cannot be empty</string>
+    <string name="error_server_host_required">Please enter a server host</string>
+    <string name="error_unknown">Unknown error</string>
+
+    <!-- Error prefix strings (used with getString + %1$s) -->
+    <string name="error_loading_directory">Failed to load directory: %1$s</string>
+    <string name="error_connection_failed">Connection failed: %1$s</string>
+    <string name="error_unexpected">Unexpected error: %1$s</string>
+    <string name="error_fetch_albums">Failed to fetch albums: %1$s</string>
+    <string name="error_fetch_artists">Failed to fetch artists: %1$s</string>
+    <string name="error_fetch_playlists">Failed to fetch playlists: %1$s</string>
+</resources>

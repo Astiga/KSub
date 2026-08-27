@@ -1,0 +1,112 @@
+[versions]
+
+kotlin-test = "2.3.0"
+coroutines-test = "1.8.0"
+turbine = "1.0.0"
+koin-core = "4.0.0"
+kotlin = "2.3.0"
+compose-plugin = "1.10.3"
+ktor = "3.1.1"
+decompose = "3.3.0"
+essenty = "2.5.0"
+media3 = "1.5.1"
+kotlinx-serialization = "1.8.0"
+image-loader = "1.10.0"
+androidx-core = "1.16.0"
+reorderable = "3.0.0"
+
+# Android
+androidx-activity-compose = "1.10.1"
+agp = "8.9.0"
+
+datastore = "1.1.3"
+
+# Logging — kermit-io 2.1.0 is built with Kotlin 2.2.0 (readable by this project's 2.3.0)
+# and against kotlinx-datetime 0.7.0 (kotlin.time.Clock) + kotlinx-io 0.8.0, matching the
+# transitive versions pulled in by Kotlin 2.3.0 / Compose 1.10.3. Older kermit-io 2.0.6 was
+# built against the pre-typealias kotlinx.datetime.Clock and fails with an IrLinkageError.
+kermit = "2.1.0"
+kotlinx-io = "0.8.0"   # matches kermit-io 2.1.0's transitive kotlinx-io-core
+
+
+
+[libraries]
+# AndroidX
+androidx-activity-compose = { module = "androidx.activity:activity-compose", version.ref = "androidx-activity-compose" }
+
+# Media3
+androidx-media3-exoplayer = { module = "androidx.media3:media3-exoplayer", version.ref = "media3" }
+androidx-media3-session = { module = "androidx.media3:media3-session", version.ref = "media3" }
+androidx-media3-ui = { module = "androidx.media3:media3-ui", version.ref = "media3" }
+androidx-core = { group = "androidx.core", name = "core", version.ref = "androidx-core" }
+
+#essenty
+essenty-lifecycle = { module = "com.arkivanov.essenty:lifecycle", version.ref = "essenty" }
+
+#decompose
+decompose = { module = "com.arkivanov.decompose:decompose", version.ref = "decompose" }
+decompose-compose = { module = "com.arkivanov.decompose:extensions-compose-experimental", version.ref = "decompose" }
+
+# Ktor
+ktor-client-core = { module = "io.ktor:ktor-client-core", version.ref = "ktor" }
+ktor-content-negotiation = { module = "io.ktor:ktor-client-content-negotiation", version.ref = "ktor" }
+ktor-logging = { module = "io.ktor:ktor-client-logging", version.ref = "ktor" }
+ktor-serialization = { module = "io.ktor:ktor-serialization-kotlinx-json", version.ref = "ktor" }
+
+# KotlinX
+kotlinx-serialization-json = { module = "org.jetbrains.kotlinx:kotlinx-serialization-json", version.ref = "kotlinx-serialization" }
+
+# Logging
+kermit = { module = "co.touchlab:kermit", version.ref = "kermit" }
+kermit-io = { module = "co.touchlab:kermit-io", version.ref = "kermit" }
+kotlinx-io-core = { module = "org.jetbrains.kotlinx:kotlinx-io-core", version.ref = "kotlinx-io" }
+
+# Image loader
+image-loader = { module = "io.github.qdsfdhvh:image-loader", version.ref = "image-loader" }
+
+# Reorderable
+reorderable = { module = "sh.calvin.reorderable:reorderable", version.ref = "reorderable" }
+
+# Koin
+koin-android = { module = "io.insert-koin:koin-android", version.ref = "koin-core" }
+koin-core = { module = "io.insert-koin:koin-core", version.ref = "koin-core" }
+koin-compose = { module = "io.insert-koin:koin-compose", version.ref = "koin-core" }
+
+# Testing
+kotlin-test = { module = "org.jetbrains.kotlin:kotlin-test", version.ref = "kotlin-test" }
+kotlin-test-junit = { module = "org.jetbrains.kotlin:kotlin-test-junit", version.ref = "kotlin-test" }
+kotlin-test-annotations = { module = "org.jetbrains.kotlin:kotlin-test-annotations-common", version.ref = "kotlin-test" }
+coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "coroutines-test" }
+turbine = { module = "app.cash.turbine:turbine", version.ref = "turbine" }
+
+#datastore
+datastore-core = { module = "androidx.datastore:datastore", version.ref = "datastore" }
+datastore-preferences = { module = "androidx.datastore:datastore-preferences", version.ref = "datastore" }
+
+
+[plugins]
+# Multiplatform
+kotlin-android = { id = "org.jetbrains.kotlin.android", version.ref = "kotlin" }
+kotlin-multiplatform = { id = "org.jetbrains.kotlin.multiplatform", version.ref = "kotlin" }
+kotlin-parcelize = { id = "org.jetbrains.kotlin.plugin.parcelize", version.ref = "kotlin" }
+jetbrains-compose = { id = "org.jetbrains.compose", version.ref = "compose-plugin" }
+kotlinx-serialization = { id = "org.jetbrains.kotlin.plugin.serialization", version.ref = "kotlin" }
+compose-compiler = { id = "org.jetbrains.kotlin.plugin.compose", version.ref = "kotlin" }
+
+# Android
+android-library = { id = "com.android.library", version.ref = "agp" }
+android-application = { id = "com.android.application", version.ref = "agp" }
+
+[bundles]
+
+decompose = [
+    "decompose",
+    "decompose-compose"
+]
+
+testing = [
+    "kotlin-test",
+    "kotlin-test-annotations",
+    "coroutines-test",
+    "turbine"
+]

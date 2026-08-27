@@ -1,0 +1,32 @@
+*.iml
+.gradle
+/local.properties
+/.idea
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+build/
+/captures
+.externalNativeBuild
+.cxx
+/.kotlin
+
+# Log files
+*.log
+
+# Agentic tooling — deliberately not committed, see AI_USAGE.md
+.claude/
+.gemini/
+.cursor/
+.opencode/
+.aider*
+CLAUDE.md
+GEMINI.md
+AGENTS.md
+opencode.json
+.mcp.json
+dev/secrets.md
